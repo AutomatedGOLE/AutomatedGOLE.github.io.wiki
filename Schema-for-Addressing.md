@@ -8,7 +8,7 @@ Layer 3: The AutoGOLE uses prefix 10.250.xx.yy/24 where xx are the AutoGOLE VLAN
 numbers 79-97 (abbreviation of full AutoGOLE VLAN range: 1779-1799) and
 yy is the GOLE/Network Identifier, this is assigned as below:
 
-	10.250.xx.1	NetherLight
+	10.250.xx.1 	NetherLight
 	10.250.xx.2 	StarLight
 	10.250.xx.3	MAN LAN
 	10.250.xx.4	CzechLight
