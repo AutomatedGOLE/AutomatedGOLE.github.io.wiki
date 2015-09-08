@@ -1,5 +1,4 @@
 **Connectors**
-
 Below all AutoGOLE instances are listed with their contact details.
 
 
