@@ -10,14 +10,14 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 
 	10.250.xx.1 	NetherLight
 	10.250.xx.2 	StarLight
-	10.250.xx.3	MAN LAN
-	10.250.xx.4	CzechLight
-	10.250.xx.5	NORDUnet
-	10.250.xx.6	CERN
-	10.250.xx.7	UvA
-	10.250.xx.8	PSNC
-	10.250.xx.9	JGN2
-	10.250.xx.10	AIST
+	10.250.xx.3 	MAN LAN
+	10.250.xx.4 	CzechLight
+	10.250.xx.5 	NORDUnet
+	10.250.xx.6 	CERN
+	10.250.xx.7 	UvA
+	10.250.xx.8 	PSNC
+	10.250.xx.9 	JGN2
+	10.250.xx.10 	AIST
 	10.250.xx.11	KDDI-Labs
 	10.250.xx.12	Caltech
 	10.250.xx.13	Univ of Essex
