@@ -33,16 +33,17 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.23	ESnet
 	10.250.xx.24	SURFnet
 	10.250.xx.25	SINET
+
+	10.250.xx.32	PS, 10g 	urn:ogf:network:lsanca.pacificwave.net:2016:topology:irnc-10g02.lsanca
+	10.250.xx.33 	PS, 10g 	urn:ogf:network:snvaca.pacificwave.net:2016:topology:irnc-10g01.snvaca
+ 	10.250.xx.34  	PS, 10g  	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-10g02.sttlwa
+  	10.250.xx.35   	DTN, 100g   	urn:ogf:network:lsanca.pacificwave.net:2016:topology:dtn0.lsanca
+
 	10.250.xx.50	iCAIR 1 (Chicago)
 	10.250.xx.51	iCAIR 2 (Chicago)
 	10.250.84.40	RNP (vlan 1804 @ rjo-1 endpoint)
 	
-	SuperComputing 2014	
-	10.250.xx.26	SC’14 Showfloor (New Orleans)
-	10.250.84.27	AIST booth at SC
-	10.250.84.28	GÉANT booth at SC
-	10.250.84.29	SURF booth at SC
-	10.250.84.30	PSNC booth at SC
+	
 
 	Enlighten Your Research	
 	10.250.84.39	CSC (Finland)
