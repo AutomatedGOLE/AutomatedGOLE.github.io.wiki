@@ -34,6 +34,9 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.24	SURFnet
 	10.250.xx.25	SINET
 
+	10.250.xx.27	TWAREN
+	10.250.xx.28	TWAREN
+
 	10.250.xx.32	PS, 10g 	urn:ogf:network:lsanca.pacificwave.net:2016:topology:irnc-10g02.lsanca
 	10.250.xx.33 	PS, 10g 	urn:ogf:network:snvaca.pacificwave.net:2016:topology:irnc-10g01.snvaca
  	10.250.xx.34  	PS, 10g  	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-10g02.sttlwa
@@ -44,6 +47,5 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.84.40	RNP (vlan 1804 @ rjo-1 endpoint)
 	
 	
-
 	Enlighten Your Research	
 	10.250.84.39	CSC (Finland)
