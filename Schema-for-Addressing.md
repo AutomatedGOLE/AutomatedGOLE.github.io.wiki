@@ -41,6 +41,8 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.33 	PS, 10g 	urn:ogf:network:snvaca.pacificwave.net:2016:topology:irnc-10g01.snvaca
  	10.250.xx.34  	PS, 10g  	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-10g02.sttlwa
   	10.250.xx.35   	DTN, 100g   	urn:ogf:network:lsanca.pacificwave.net:2016:topology:dtn0.lsanca
+  	10.250.xx.36    Seattle  	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-100g01.sttlwa
+  	10.250.xx.37   	Los Angeles   	urn:ogf:network:lsanca.pacificwave.net:2016:topology:irnc-100g01.lsanca
 
 	10.250.xx.50	iCAIR 1 (Chicago)
 	10.250.xx.51	iCAIR 2 (Chicago)
