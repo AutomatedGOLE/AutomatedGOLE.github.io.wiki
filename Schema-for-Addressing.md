@@ -47,6 +47,9 @@ yy is the GOLE/Network Identifier, this is assigned as below:
   	10.250.xx.38   	PacWave IRNC DTN Seattle   	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-dtn01.sttlwa
   	10.250.xx.39    PacWave IRNC DTN II  	urn:
   	10.250.xx.41   	PacWave IRNC DTN III  	urn:
+  	10.250.xx.42   	PacWave Tokyo  I 	urn:
+  	10.250.xx.43   	PacWave Tokyo  II 	urn:
+  	10.250.xx.44   	PacWave Tokyo  III 	urn:
 
 	10.250.xx.50	iCAIR 1 (Chicago)
 	10.250.xx.51	iCAIR 2 (Chicago)
