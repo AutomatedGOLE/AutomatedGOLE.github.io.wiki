@@ -24,7 +24,7 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.14	i2CAT
 	10.250.xx.15	CESNET
 	10.250.xx.16	GÉANT
-	10.250.xx.17	KrLight
+	10.250.xx.17	KrLight/KISTI
 	10.250.xx.18	GLORIAD (Chicago)
 	10.250.xx.19	GLORIAD (Seattle)
 	10.250.xx.20	SingAREN (GLIF 2013)
