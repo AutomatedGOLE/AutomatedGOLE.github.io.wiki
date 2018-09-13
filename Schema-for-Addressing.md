@@ -33,6 +33,7 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.23	ESnet
 	10.250.xx.24	SURFnet
 	10.250.xx.25	SINET
+	10.250.xx.26	Canarie/MOXY
 
 	10.250.xx.27	TWAREN
 	10.250.xx.28	TWAREN
