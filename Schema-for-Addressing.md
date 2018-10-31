@@ -56,6 +56,13 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.51	iCAIR 2 (Chicago)
 	10.250.84.40	RNP (vlan 1804 @ rjo-1 endpoint)
 	
+DTN VLAN 2038 specific:
+	10.250.38.60 SURFsara DTN I
+	10.250.38.61 SURFsara DTN II
+	10.250.38.62 SURFsara DTN III
+	10.250.38.63 SURFsara DTN IV
+
+
+
+
 	
-	Enlighten Your Research	
-	10.250.84.39	CSC (Finland)
