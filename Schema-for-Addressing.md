@@ -61,6 +61,9 @@ DTN VLAN 2038 specific:
 	10.250.38.61 SURFsara DTN II
 	10.250.38.62 SURFsara DTN III
 	10.250.38.63 SURFsara DTN IV
+        10.250.38.64 SURFnet DTN AMS
+
+
 
 
 
