@@ -62,3 +62,5 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.38.62 SURFsara DTN III
 	10.250.38.63 SURFsara DTN IV
         10.250.38.64 SURFnet DTN AMS
+        10.250.38.66 NIKHEF DTN
+
