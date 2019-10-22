@@ -65,7 +65,7 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.38.65 SC'18-Dallas DTN 
 	10.250.38.66 NIKHEF DTN
 
-        VLAN 1057 and VLAN 1058 specific:
+	VLAN 1057 and VLAN 1058 specific:
 	10.250.57.xx	MANLAN
 	10.250.58.xx	WIX
 
