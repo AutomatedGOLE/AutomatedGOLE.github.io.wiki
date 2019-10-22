@@ -55,9 +55,6 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.50	iCAIR 1 (Chicago)
 	10.250.xx.51	iCAIR 2 (Chicago)
 	10.250.84.40	RNP (vlan 1804 @ rjo-1 endpoint)
-
-	10.250.xx.57	MANLAN
-	10.250.xx.58	WIX
 	
         DTN VLAN 2038 specific:
 	10.250.38.60 SURFsara DTN I
@@ -67,4 +64,8 @@ yy is the GOLE/Network Identifier, this is assigned as below:
         10.250.38.64 SURFnet DTN AMS
         10.250.38.65 SC'18-Dallas DTN 
         10.250.38.66 NIKHEF DTN
+
+        VLAN 1057 and VLAN 1058 specific:
+	10.250.57.xx	MANLAN
+	10.250.58.xx	WIX
 
