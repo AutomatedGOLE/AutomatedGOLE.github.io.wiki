@@ -61,9 +61,9 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.38.61 SURFsara DTN II
 	10.250.38.62 SURFsara DTN III
 	10.250.38.63 SURFsara DTN IV
-        10.250.38.64 SURFnet DTN AMS
-        10.250.38.65 SC'18-Dallas DTN 
-        10.250.38.66 NIKHEF DTN
+	10.250.38.64 SURFnet DTN AMS
+	10.250.38.65 SC'18-Dallas DTN 
+	10.250.38.66 NIKHEF DTN
 
         VLAN 1057 and VLAN 1058 specific:
 	10.250.57.xx	MANLAN
