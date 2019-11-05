@@ -87,5 +87,5 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.85.67 	CERN DTN by Caltech
 	10.250.85.68 	TIFR DTN
 	10.250.85.70 	SC'19 Showfloor DTN1
-	10.250.85.71 	SC'19 Showfloor DTN1
-	10.250.85.72 	SC'19 Showfloor DTN1
+	10.250.85.71 	SC'19 Showfloor DTN2
+	10.250.85.72 	SC'19 Showfloor DTN3
