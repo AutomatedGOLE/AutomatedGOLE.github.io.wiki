@@ -71,19 +71,18 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 
 	VLAN range 3985-3989 (Persistent Multiresource Infrastructure) specific:
 	(10.250.85.xx as base example below)
-	10.250.85.1 	NetherLight 	urn:ogf:network:openflow.netherlight.net:2016:topology:ps1?vlan=1779-1799
+	10.250.85.1 	NetherLight
 	10.250.85.2 	StarLight
-	10.250.85.6 	CERN DTN
-	10.250.85.7 	UvA
-	10.250.85.22	SouthernLight
-	10.250.85.23	ESnet
-	10.250.85.24	SURFnet
-	10.250.85.26	Canarie/MOXY
+	10.250.85.6 	CERN DTN by SURF
+	10.250.85.7 	UvA DTN
+	10.250.85.22	SouthernLight/RNP DTN
+	10.250.85.23	ESnet DTN
+	10.250.85.24	SURFnet DTN AMS
   	10.250.85.35   	PacWave DTN, 100g   	urn:ogf:network:lsanca.pacificwave.net:2016:topology:dtn0.lsanca
   	10.250.85.36    PacWave Seattle  	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-100g01.sttlwa
   	10.250.85.37   	PacWave Los Angeles   	urn:ogf:network:lsanca.pacificwave.net:2016:topology:irnc-100g01.lsanca
-
   	10.250.85.38   	PacWave IRNC DTN Seattle   	urn:ogf:network:sttlwa.pacificwave.net:2016:topology:irnc-dtn01.sttlwa
-
-	10.250.85.50	iCAIR 1 (Chicago)
-	10.250.85.51	iCAIR 2 (Chicago)
+	10.250.85.50	iCAIR DTN1 (Chicago)
+	10.250.85.51	iCAIR DTN2 (Chicago)
+	10.250.85.67 	CERN DTN by Caltech
+	10.250.85.68 	TIFR DTN
