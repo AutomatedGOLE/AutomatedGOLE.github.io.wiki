@@ -31,7 +31,7 @@ yy is the GOLE/Network Identifier, this is assigned as below:
 	10.250.xx.21	AMPATH
 	10.250.xx.22	SouthernLight
 	10.250.xx.23	ESnet
-	10.250.xx.24	SURFnet
+	10.250.xx.24	SURFnet / SURFnet at CERN
 	10.250.xx.25	SINET
 	10.250.xx.26	Canarie/MOXY
 
